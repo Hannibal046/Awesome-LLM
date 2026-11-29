@@ -548,6 +548,7 @@
 - [Agentic Radar](https://github.com/splx-ai/agentic-radar) - Open-source CLI security scanner for agentic workflows. Scans your workflow’s source code, detects vulnerabilities, and generates an interactive visualization along with a detailed security report. Supports LangGraph, CrewAI, n8n, OpenAI Agents, and more.
 - [LangWatch](https://github.com/langwatch/langwatch) - Open-source LLM observability, prompt evaulation, and prompt optimzation platform.
 - [TensorZero](https://www.tensorzero.com/) - TensorZero is an open-source framework for building production-grade LLM applications. It unifies an LLM gateway, observability, optimization, evaluations, and experimentation.
+- [Destiny by Nandai Jewels](https://nandai.org) - Native Swift 6 and Metal 3 Apple Silicon AI workstation with zero-login local GGUF inference (`78.62 tok/s` on M4 Pro), `42.30 GB` open Hugging Face weights, CERN Zenodo DOI `10.5281/zenodo.24642737`, MIT `destiny-mcp` stdio server, and CycloneDX 1.6 SBOM verification CLI.
 
 </details>
 
