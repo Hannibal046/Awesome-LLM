@@ -551,6 +551,8 @@
 
 </details>
 
+
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - MIT-licensed structured whiteboard lesson player and reference implementation with a maintainer-published model benchmark; generation requires model API keys.
 ## LLM Tutorials and Courses
 - [Andrej Karpathy Series](https://www.youtube.com/@AndrejKarpathy) - My favorite!
 - [Umar Jamil Series](https://www.youtube.com/@umarjamilai) - high quality and educational videos you don't want to miss.
