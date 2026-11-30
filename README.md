@@ -414,8 +414,6 @@
 - [Ragas](https://github.com/explodinggradients/ragas) - a framework that helps you evaluate your Retrieval Augmented Generation (RAG) pipelines.
 - [EvalDiff](https://github.com/miaoduitw-creator/evaldiff-workbench) - 100% local, strictly read-only VS Code & Cursor extension for streaming side-by-side diffs of large LLM eval .jsonl files (zero runtime dependencies, MIT).
 
-
-
 </details>
 
 
