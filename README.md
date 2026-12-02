@@ -412,6 +412,7 @@
 - [Giskard](https://github.com/Giskard-AI/giskard) - Testing & evaluation library for LLM applications, in particular RAGs
 - [LangSmith](https://www.langchain.com/langsmith) - a unified platform from LangChain framework for: evaluation, collaboration HITL (Human In The Loop), logging and monitoring LLM applications.  
 - [Ragas](https://github.com/explodinggradients/ragas) - a framework that helps you evaluate your Retrieval Augmented Generation (RAG) pipelines.
+- **[TokenMargin.dev](https://tokenmargin.dev)** — Interactive LLM API unit-economics simulator, SaaS seat-margin stress-tester, and multi-provider litellm_config.yaml router generator syncing live pricing across 470+ models (OpenRouter, DeepInfra, Groq, Cerebras, Anthropic, OpenAI, Gemini).
 
 </details>
 
