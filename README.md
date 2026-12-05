@@ -551,6 +551,8 @@
 
 </details>
 
+
+- [ViralForge](https://github.com/fendouai/ViralForge) - A local video-analysis CLI/MCP toolchain that gives coding agents editable VFML project artifacts; video-generation adapters remain incomplete.
 ## LLM Tutorials and Courses
 - [Andrej Karpathy Series](https://www.youtube.com/@AndrejKarpathy) - My favorite!
 - [Umar Jamil Series](https://www.youtube.com/@umarjamilai) - high quality and educational videos you don't want to miss.
