@@ -412,6 +412,7 @@
 - [Giskard](https://github.com/Giskard-AI/giskard) - Testing & evaluation library for LLM applications, in particular RAGs
 - [LangSmith](https://www.langchain.com/langsmith) - a unified platform from LangChain framework for: evaluation, collaboration HITL (Human In The Loop), logging and monitoring LLM applications.  
 - [Ragas](https://github.com/explodinggradients/ragas) - a framework that helps you evaluate your Retrieval Augmented Generation (RAG) pipelines.
+- [AgentLeak](https://github.com/yagobski/agentleak) - Benchmark and local SDK/CLI for evaluating privacy leakage across internal channels (inter-agent messages, tool calls, shared memory) in multi-agent LLM systems.
 
 </details>
 
