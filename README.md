@@ -475,6 +475,7 @@
 - [Liger-Kernel](https://github.com/linkedin/Liger-Kernel) - Efficient Triton Kernels for LLM Training.
 - [prima.cpp](https://github.com/Lizonghang/prima.cpp) - A distributed implementation of llama.cpp that lets you run 70B-level LLMs on your everyday devices.
 - [deploy-llms-with-ansible](https://github.com/xamey/deploy-llms-with-ansible) - Easily deploy any LLM on a VM with minimal configuration, using Ansible.
+- [Inference.net](https://inference.net/) - Hosted LLM inference API with OpenAI and Anthropic compatible endpoints, automatic prompt caching, default Zero Data Retention (ZDR), and open-weight models including Kimi K3.1 Pro, DeepSeek V4.1 Flash, and GLM 5.3.
 
 </details>
 
