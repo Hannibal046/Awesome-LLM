@@ -412,6 +412,7 @@
 - [Giskard](https://github.com/Giskard-AI/giskard) - Testing & evaluation library for LLM applications, in particular RAGs
 - [LangSmith](https://www.langchain.com/langsmith) - a unified platform from LangChain framework for: evaluation, collaboration HITL (Human In The Loop), logging and monitoring LLM applications.  
 - [Ragas](https://github.com/explodinggradients/ragas) - a framework that helps you evaluate your Retrieval Augmented Generation (RAG) pipelines.
+- [EcoCompute](https://github.com/hongping-zh/ecocompute-mlcube) - An MLCube container + dataset measuring the real energy of quantized LLM inference (INT8/NF4/FP8 vs FP16) on NVIDIA GPUs via direct NVML sampling, with a validator that recomputes energy totals from per-sample power traces.
 
 </details>
 
