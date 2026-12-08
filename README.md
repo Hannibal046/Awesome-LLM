@@ -489,6 +489,7 @@
 <summary>more applications</summary>
 
 
+- [AgentDo](https://ad9.ai/en/) - Native Rust desktop AI workspace for Windows & macOS with a side-by-side Context Deck, 1-click setup/repair for 22 local AI tools (Claude Code, Codex CLI, OpenClaw, Cherry Studio, SillyTavern, Ollama), 1-second SHA-256 config rollback, and offline AI Coding Wrapped (`$0` forever BYOK local core).
 - [MLflow](https://mlflow.org/) - MLflow: An open-source framework for the end-to-end machine learning lifecycle, helping developers track experiments, evaluate models/prompts, deploy models, and add observability with tracing.
 - [Swiss Army Llama](https://github.com/Dicklesworthstone/swiss_army_llama) - Comprehensive set of tools for working with local LLMs for various tasks.
 - [LiteChain](https://github.com/rogeriochaves/litechain) - Lightweight alternative to LangChain for composing LLMs 
