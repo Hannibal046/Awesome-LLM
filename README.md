@@ -489,6 +489,7 @@
 <summary>more applications</summary>
 
 
+- [OLEG x402 Verification & DevSecOps MCP](https://x402.fored.id/mcp) - Streamable HTTP MCP server exposing 343 deterministic security, DNS/TLS, OpenAPI, CVE, and Web3/EVM/Solana verification tools with pay-per-call Base USDC (x402).
 - [MLflow](https://mlflow.org/) - MLflow: An open-source framework for the end-to-end machine learning lifecycle, helping developers track experiments, evaluate models/prompts, deploy models, and add observability with tracing.
 - [Swiss Army Llama](https://github.com/Dicklesworthstone/swiss_army_llama) - Comprehensive set of tools for working with local LLMs for various tasks.
 - [LiteChain](https://github.com/rogeriochaves/litechain) - Lightweight alternative to LangChain for composing LLMs 
