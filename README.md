@@ -610,6 +610,7 @@
 - [EasyEdit](https://github.com/zjunlp/EasyEdit) - An easy-to-use framework to edit large language models.
 - [chatgpt-shroud](https://github.com/guyShilo/chatgpt-shroud) - A Chrome extension for OpenAI's ChatGPT, enhancing user privacy by enabling easy hiding and unhiding of chat history. Ideal for privacy during screen shares.
 - [AI For Developers](https://aifordevelopers.org) - List of AI Tools and Agents for Developers
+- [Imuxuan LLM VRAM & DeepSeek Calculator](https://tools.imuxuan.com/deepseek-vram-calculator/) - Interactive browser calculator for estimating GPU VRAM, KV-cache, and hardware sizing for DeepSeek R1/V3, Llama, Qwen, and Mistral across FP16, Q8, and Q4_K_M quantizations.
 
 ## Contributing
 
