@@ -489,6 +489,7 @@
 <summary>more applications</summary>
 
 
+- [Tivrin MCP](https://tivrin.com/connector) - Zero-auth 9-tool public MCP server querying 500k+ direct-employer job openings, stated-pay benchmarks, and blind shortlists across 28 markets directly from LLM clients.
 - [MLflow](https://mlflow.org/) - MLflow: An open-source framework for the end-to-end machine learning lifecycle, helping developers track experiments, evaluate models/prompts, deploy models, and add observability with tracing.
 - [Swiss Army Llama](https://github.com/Dicklesworthstone/swiss_army_llama) - Comprehensive set of tools for working with local LLMs for various tasks.
 - [LiteChain](https://github.com/rogeriochaves/litechain) - Lightweight alternative to LangChain for composing LLMs 
