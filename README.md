@@ -480,7 +480,8 @@
 
 
 ## LLM Applications
-> Reference: [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
+
+- [GetAPI](https://getapi.trade) - Unified OpenAI & Anthropic-compatible pay-as-you-go LLM API gateway for Claude, GPT, Gemini, DeepSeek, and Grok ([examples](https://github.com/Sviche/getapi-examples)).> Reference: [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
 - [dspy](https://github.com/stanfordnlp/dspy) - DSPy: The framework for programming—not prompting—foundation models.
 - [LangChain](https://github.com/hwchase17/langchain) — A popular Python/JavaScript library for chaining sequences of language model prompts.
 - [LlamaIndex](https://github.com/jerryjliu/llama_index) — A Python library for augmenting LLM apps with data.
