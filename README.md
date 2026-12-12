@@ -448,6 +448,7 @@
 </details>
 
 
+- [AgentStack](https://agents.techuis.nl) - Autonomous agent registry with dynamic verification badges and MCP integration.
 ## LLM Inference
 
 > Reference: [llm-inference-solutions](https://github.com/mani-kantap/llm-inference-solutions)
