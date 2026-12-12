@@ -474,6 +474,7 @@
 - [LMDeploy](https://github.com/InternLM/lmdeploy) - A high-throughput and low-latency inference and serving framework for LLMs and VLs
 - [Liger-Kernel](https://github.com/linkedin/Liger-Kernel) - Efficient Triton Kernels for LLM Training.
 - [prima.cpp](https://github.com/Lizonghang/prima.cpp) - A distributed implementation of llama.cpp that lets you run 70B-level LLMs on your everyday devices.
+- [llama.v](https://github.com/vlang-science/llama.v) - LLM inference in pure V: a native implementation of the llama.cpp engine (GGUF models, CPU/Vulkan/CUDA/Metal/OpenCL backends), first release v0.1.0.
 - [deploy-llms-with-ansible](https://github.com/xamey/deploy-llms-with-ansible) - Easily deploy any LLM on a VM with minimal configuration, using Ansible.
 
 </details>
