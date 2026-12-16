@@ -388,6 +388,13 @@
   - [Kimi-K2](https://huggingface.co/collections/moonshotai/kimi-k2-6871243b990f2af5ba60617d)
     
 </details>
+<details>
+<summary>Krummholz AI</summary>
+  
+  - [Atlantic 27B 1.0](https://krummholz.ai/llms/model-cards/atlantic-1-0/)
+  - [Atlantic Lite 4B 1.0](https://krummholz.ai/llms/model-cards/atlantic-lite-1-0/)
+    
+</details>
 
 
 ## LLM Data
