@@ -484,6 +484,7 @@
 - [dspy](https://github.com/stanfordnlp/dspy) - DSPy: The framework for programming—not prompting—foundation models.
 - [LangChain](https://github.com/hwchase17/langchain) — A popular Python/JavaScript library for chaining sequences of language model prompts.
 - [LlamaIndex](https://github.com/jerryjliu/llama_index) — A Python library for augmenting LLM apps with data.
+- [BrainAPI](https://github.com/Lumen-Labs/brainapi2) - Knowledge-graph memory and context layer for AI agents; answers include the graph path they came from.
 
 <details>
 <summary>more applications</summary>
