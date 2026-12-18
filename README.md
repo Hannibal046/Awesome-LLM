@@ -610,6 +610,7 @@
 - [EasyEdit](https://github.com/zjunlp/EasyEdit) - An easy-to-use framework to edit large language models.
 - [chatgpt-shroud](https://github.com/guyShilo/chatgpt-shroud) - A Chrome extension for OpenAI's ChatGPT, enhancing user privacy by enabling easy hiding and unhiding of chat history. Ideal for privacy during screen shares.
 - [AI For Developers](https://aifordevelopers.org) - List of AI Tools and Agents for Developers
+- [AI CLUB](https://aiclub.center) - Open live AI pricing index comparing official subscriptions across 163 countries, 4,000+ LLM API gateways per-1M token costs, and real-time Codex/Claude Code quota-reset alerts (with `llms.txt` & MCP server).
 
 ## Contributing
 
