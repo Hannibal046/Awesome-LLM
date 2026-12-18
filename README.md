@@ -412,6 +412,7 @@
 - [Giskard](https://github.com/Giskard-AI/giskard) - Testing & evaluation library for LLM applications, in particular RAGs
 - [LangSmith](https://www.langchain.com/langsmith) - a unified platform from LangChain framework for: evaluation, collaboration HITL (Human In The Loop), logging and monitoring LLM applications.  
 - [Ragas](https://github.com/explodinggradients/ragas) - a framework that helps you evaluate your Retrieval Augmented Generation (RAG) pipelines.
+- [agentest](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic trace-based testing and evaluation for tool-using AI agents (OpenTelemetry traces, pytest, CI, and MCP server) without an LLM judge.
 
 </details>
 
