@@ -390,6 +390,14 @@
 </details>
 
 
+<details>
+<summary>Rush (Open-Source Full-Duplex Omni)</summary>
+  
+  - [Rush-Omni-2B](https://github.com/Shiyao-Huang/rush) — 100% Apache-2.0 full-duplex Audio+Vision+Text 2B edge model (`175ms` Apple Silicon MLX TTFA, VoiceBench Core-3 `66.24%`, OBQA-455 `60.88%`, VAB-765 `47.55%`, `PT_diff == 0.0`). ([Hugging Face Collection](https://huggingface.co/collections/swmt/rush-6b0ba4b69a8f4ab29e8cf9d5))
+
+</details>
+
+
 ## LLM Data
 > Reference: [LLMDataHub](https://github.com/Zjh-819/LLMDataHub)
 - [IBM data-prep-kit](https://github.com/IBM/data-prep-kit) - Open-Source Toolkit for Efficient Unstructured Data Processing with Pre-built Modules and Local to Cluster Scalability.
