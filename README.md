@@ -551,6 +551,8 @@
 
 </details>
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - A source-grounded tutor skill with table-driven permissions and scripted behavior checks; own-material generation requires API keys.
 ## LLM Tutorials and Courses
 - [Andrej Karpathy Series](https://www.youtube.com/@AndrejKarpathy) - My favorite!
 - [Umar Jamil Series](https://www.youtube.com/@umarjamilai) - high quality and educational videos you don't want to miss.
