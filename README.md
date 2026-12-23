@@ -484,6 +484,7 @@
 - [dspy](https://github.com/stanfordnlp/dspy) - DSPy: The framework for programming—not prompting—foundation models.
 - [LangChain](https://github.com/hwchase17/langchain) — A popular Python/JavaScript library for chaining sequences of language model prompts.
 - [LlamaIndex](https://github.com/jerryjliu/llama_index) — A Python library for augmenting LLM apps with data.
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat assistant by Seb AI Inc, no sign-up needed to try, with free models S1 Mini, S1, S1 Pro, S2, Coder and S3, premium S4 and S4.1 (free plan 12 messages/day), tools and reasoning supported. "Pushing the AI frontier"
 
 <details>
 <summary>more applications</summary>
