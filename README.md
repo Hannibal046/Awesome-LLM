@@ -153,6 +153,7 @@
 - [LiveBench](https://livebench.ai/#/) - A Challenging, Contamination-Free LLM Benchmark.
 - [Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) - aims to track, rank, and evaluate LLMs and chatbots as they are released.
 - [AlpacaEval](https://tatsu-lab.github.io/alpaca_eval/) - An Automatic Evaluator for Instruction-following Language Models using Nous benchmark suite.
+- [AIChatIndex](https://aichatindex.com/benchmarks/models/) - Independent 50-turn memory, 8K distractor Temporal Drift (Protocol v1.3), and AI slop benchmarks across open-weight LLM APIs.
 <details>
   <summary> other leaderboards </summary>
 
