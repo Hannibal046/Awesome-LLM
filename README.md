@@ -244,6 +244,7 @@
 <details>
 <summary>Google</summary>
 
+  - [MedGemma-4|27B](https://arxiv.org/abs/2507.05201)
   - [Gemma2-9|27B](https://blog.google/technology/developers/google-gemma-2/)
   - [Gemma-2|7B](https://blog.google/technology/developers/gemma-open-models/)
   - [RecurrentGemma-2B](https://github.com/google-deepmind/recurrentgemma)
