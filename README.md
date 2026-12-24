@@ -401,6 +401,7 @@
 - [lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) - A framework for few-shot evaluation of language models.
 - [lighteval](https://github.com/huggingface/lighteval) - a lightweight LLM evaluation suite that Hugging Face has been using internally.
 - [simple-evals](https://github.com/openai/simple-evals) - Eval tools by OpenAI.
+- [ManifoldDiff](https://github.com/sashwat2212/manifolddiff): Open-source PyTorch/Triton toolkit and interactive 3D Atlas implementing NeurIPS 2026 Best Paper Metric Similarity Analysis (arXiv:2603.28764) to detect hidden intrinsic geometry collapse in 4-bit NF4 quantized LLMs, LoRA adapters, and Base-vs-Instruct checkpoints.
 
 <details>
 <summary>other evaluation frameworks</summary>
