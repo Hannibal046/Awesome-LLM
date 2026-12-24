@@ -477,7 +477,7 @@
 - [deploy-llms-with-ansible](https://github.com/xamey/deploy-llms-with-ansible) - Easily deploy any LLM on a VM with minimal configuration, using Ansible.
 
 </details>
-
+- [Veselo AI](https://veselo.ai/en) ([GitHub](https://github.com/KOLAYDER69/veselo-ai)): Unified OpenAI-compatible inference gateway to 209+ LLM, vision, image, video, and TTS models with a hosted remote OAuth 2.1 MCP server and open-source SDKs (TypeScript, Python, Go, Rust, PHP).
 
 ## LLM Applications
 > Reference: [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
