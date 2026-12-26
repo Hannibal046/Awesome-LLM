@@ -481,6 +481,7 @@
 
 ## LLM Applications
 > Reference: [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
+- [Loom (ContextGraph)](https://github.com/kishorm3795/context-canvas) - Spatial 2D/3D node-based LLM prompt & context debugger with leave-one-out token attribution heatmaps, A/B diffing, time-travel branching, and eval suites ([Live Demo](https://loom-context-canvas.onrender.com/)).
 - [dspy](https://github.com/stanfordnlp/dspy) - DSPy: The framework for programming—not prompting—foundation models.
 - [LangChain](https://github.com/hwchase17/langchain) — A popular Python/JavaScript library for chaining sequences of language model prompts.
 - [LlamaIndex](https://github.com/jerryjliu/llama_index) — A Python library for augmenting LLM apps with data.
