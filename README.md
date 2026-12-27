@@ -487,6 +487,7 @@
 
 <details>
 <summary>more applications</summary>
+- [aipulse24](https://aipulse24.net/) - Free LLM/agent cost, VRAM-fit and GPU ROI calculators, with a zero-API-key [MCP server](https://github.com/hahachenchen58-web/aipulse24-mcp).
 
 
 - [MLflow](https://mlflow.org/) - MLflow: An open-source framework for the end-to-end machine learning lifecycle, helping developers track experiments, evaluate models/prompts, deploy models, and add observability with tracing.
