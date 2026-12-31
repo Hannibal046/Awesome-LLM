@@ -157,6 +157,7 @@
   <summary> other leaderboards </summary>
 
 - [ACLUE](https://github.com/isen-zhang/ACLUE) - an evaluation benchmark focused on ancient Chinese language comprehension. 
+- [ai0006 Open AI Index](https://github.com/xxjrq/ai0006-open-ai-index) - an MIT-licensed daily JSON & Markdown mirror of 516 tracked models, Terminal-Bench 4.0 coding rankings, and live OpenRouter snapshots ([web leaderboard](https://ai0006.com/rankings/coding-agent-models)).
 - [BeHonest](https://gair-nlp.github.io/BeHonest/#leaderboard) - A pioneering benchmark specifically designed to assess honesty in LLMs comprehensively. 
 - [Berkeley Function-Calling Leaderboard](https://gorilla.cs.berkeley.edu/leaderboard.html) - evaluates LLM's ability to call external functions/tools.
 - [Chinese Large Model Leaderboard](https://github.com/jeinlee1991/chinese-llm-benchmark) - an expert-driven benchmark for Chineses LLMs.
