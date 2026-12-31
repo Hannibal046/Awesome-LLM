@@ -611,6 +611,7 @@
 - [chatgpt-shroud](https://github.com/guyShilo/chatgpt-shroud) - A Chrome extension for OpenAI's ChatGPT, enhancing user privacy by enabling easy hiding and unhiding of chat history. Ideal for privacy during screen shares.
 - [AI For Developers](https://aifordevelopers.org) - List of AI Tools and Agents for Developers
 
+- [Agents Launchpad](https://launchpad.smartbizcalc.com) - Community-ranked directory for indie AI agents, MCP servers, and Claude Code skills — 200+ listings, free to submit.
 ## Contributing
 
 This is an active repository and your contributions are always welcome!
