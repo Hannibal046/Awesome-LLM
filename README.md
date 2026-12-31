@@ -14,6 +14,7 @@
 - [OpenAI o3-mini](https://openai.com/index/openai-o3-mini/) - Pushing the frontier of cost-effective reasoning.
 - [DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3) - First open-sourced GPT-4o level model.
 - [Kimi-K2](https://github.com/MoonshotAI/Kimi-K2) - MoE language model with 32B active and 1T total parameters.
+- [Claude to PDF](https://neocortexai.in/claude-to-pdf) - Export Claude.ai conversations and Artifacts to clean PDF, Markdown, and JSON locally with zero server uploads.
 
 
 ## Table of Content
