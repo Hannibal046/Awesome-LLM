@@ -401,6 +401,7 @@
 - [lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) - A framework for few-shot evaluation of language models.
 - [lighteval](https://github.com/huggingface/lighteval) - a lightweight LLM evaluation suite that Hugging Face has been using internally.
 - [simple-evals](https://github.com/openai/simple-evals) - Eval tools by OpenAI.
+- [heretic-eval](https://github.com/HereticEvalBench/heretic-eval) - Run a frozen refusal-measurement panel locally on a pair of GGUF builds, base vs modified: frank refusals, benign over-refusals, capability, perplexity and paired KL divergence.
 
 <details>
 <summary>other evaluation frameworks</summary>
