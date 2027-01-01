@@ -475,6 +475,7 @@
 - [Liger-Kernel](https://github.com/linkedin/Liger-Kernel) - Efficient Triton Kernels for LLM Training.
 - [prima.cpp](https://github.com/Lizonghang/prima.cpp) - A distributed implementation of llama.cpp that lets you run 70B-level LLMs on your everyday devices.
 - [deploy-llms-with-ansible](https://github.com/xamey/deploy-llms-with-ansible) - Easily deploy any LLM on a VM with minimal configuration, using Ansible.
+- [Tensorwire](https://tensorwire.ai/docs) - OpenAI-compatible inference API for open-weight models with fixed per-tier pricing, plus free Tesseract desktop and `ai` CLI apps for local self-hosting ([Download](https://tensorwire.ai/download), [Pricing](https://tensorwire.ai/pricing)).
 
 </details>
 
