@@ -475,6 +475,7 @@
 - [Liger-Kernel](https://github.com/linkedin/Liger-Kernel) - Efficient Triton Kernels for LLM Training.
 - [prima.cpp](https://github.com/Lizonghang/prima.cpp) - A distributed implementation of llama.cpp that lets you run 70B-level LLMs on your everyday devices.
 - [deploy-llms-with-ansible](https://github.com/xamey/deploy-llms-with-ansible) - Easily deploy any LLM on a VM with minimal configuration, using Ansible.
+- [Augur](https://github.com/augmentation-ai/Augur) - Local-first Linux CPU inference runtime featuring clean-room Apache-2.0 Pure-AugLang v3.0.0 modules targeting 5-9 GB GGUF/MoE checkpoints with zero Python or GPU dependencies.
 
 </details>
 
